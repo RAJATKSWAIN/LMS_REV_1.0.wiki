@@ -6,12 +6,12 @@ Welcome to the LMS_REV_1.0 Wiki! This wiki serves as a central resource for info
 
 ## Table of Contents
 
-- [**Member Management**] (#member-management)
-- [**Author Management**] (#author-management)
-- [**Book Management**] (#book-management)
-- [**Transactions**] (#transactions)
-- [**Exception Handling**] (#exception-handling)
-- [**Version History**] (#version-history)
+- [**Member Management**](#member-management)
+- [**Author Management**](#author-management)
+- [**Book Management**](#book-management)
+- [**Transactions**](#transactions)
+- [**Exception Handling**](#exception-handling)
+- [**Version History**](#version-history)
 
 ## Sections
 
@@ -33,21 +33,22 @@ Understand the transactional aspects of LMS_REV_1.0, including borrowing, return
 
 ### Exception Handling
 
-Find information on how the system handles errors and exceptions and learn how to troubleshoot common issues.
+Find information on how the system handles errors and exceptions, and learn how to troubleshoot common issues.
 
 ### Version History
 
-Stay up to date with the evolution of LMS_REV_1.0 by checking the version history and release notes.
+Stay up-to-date with the evolution of LMS_REV_1.0 by checking the version history and release notes.
 
 ## How to Contribute
 
-This wiki is a collaborative effort. If you have valuable insights, documentation, or tips related to LMS_REV_1.0, we encourage you to contribute by submitting your content or edits. Simply follow the guidelines provided in the (CONTRIBUTING.md) document.
+This wiki is a collaborative effort. If you have valuable insights, documentation, or tips related to LMS_REV_1.0, we encourage you to contribute by submitting your content or edits. Simply follow the guidelines provided in the [Contributing](CONTRIBUTING.md) document.
 
 ## Support and Contact
 
 For technical support or inquiries, please reach out to our support team at [support@lmsrev1.com](mailto:support@lmsrev1.com).
 
 Thank you for being a part of the LMS_REV_1.0 community!
+
 
 
 
