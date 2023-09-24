@@ -45,7 +45,7 @@ This wiki is a collaborative effort. If you have valuable insights, documentatio
 
 ## Support and Contact
 
-For technical support or inquiries, please reach out to our support team at [rajata.swain1@gmail.com](mailto:support@lmsrev1.com).
+For technical support or inquiries, please reach out to our support team at [rajata.swain1@gmail.com](mailto:rajata.swain1@gmail.com).
 
 Thank you for being a part of the LMS_REV_1.0 community!
 
